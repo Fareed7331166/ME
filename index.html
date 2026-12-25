@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fareed Shoukat, mobile developer</title>
+<meta name="claude:search" content="Draft portfolio page for Fareed Shoukat, a mobile developer working on Android, iOS and cross-platform apps. It has an introduction, areas of work, projects, experience and contact sections, with marked spaces for details still to be added.">
+<style>
+/* layout: left-aligned single column; platform trio, then projects, experience, contact */
+:root{--bg:#f4f6f8;--card:#fff;--ink:#14202b;--mute:#52616f;--accent:#0b6e75;--line:#d5dde3;
+--display:"Sora",system-ui,sans-serif;--body:"Source Sans 3",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f161d;--card:#17212a;--ink:#e7eef3;--mute:#9dadba;--accent:#55c5c9;--line:#2a3844}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f161d;--card:#17212a;--ink:#e7eef3;--mute:#9dadba;--accent:#55c5c9;--line:#2a3844}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 var(--body)}
+main{max-width:860px;margin:0 auto;padding:56px 20px}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.2rem,7vw,3.6rem)}
+h2{font-size:1.4rem;margin-bottom:18px}
+h3{font-size:1.05rem;margin-bottom:6px}
+a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+ul{margin:8px 0 0;padding-left:20px;max-width:66ch}li{margin-bottom:4px}
+.meta{color:var(--mute);font-size:.98rem}.job{margin-bottom:26px}.tech{color:var(--mute);font-size:.95rem;margin-top:10px}
+.links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px}
+p{margin:0;max-width:62ch}
+.role{color:var(--accent);font:600 1.15rem var(--display);margin:12px 0 18px}
+.status{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:99px;padding:3px 14px;font-size:.95rem;margin-bottom:20px}
+section{border-top:1px solid var(--line);padding-top:32px;margin-top:44px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+p+p{margin-top:8px}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+<main>
+<header>
+<span class="status">Open to new roles</span>
+<h1>Fareed Shoukat</h1>
+<p class="role">Principal Software Engineer: Android, iOS and full stack</p>
+<p>I have 7+ years of experience building native Android and iOS apps and backend services, most recently for healthcare and telehealth products. I work from Java Spring Boot APIs through to the mobile screen, and build cross-platform apps with Kotlin Multiplatform, Flutter and React Native.</p>
+<div class="links"><span>Lahore, Pakistan</span><span><a href="mailto:Freed.shoukat@gmail.com">Freed.shoukat@gmail.com</a></span><span><a href="https://www.linkedin.com/in/fareed-shoukat-490a47148">linkedin.com/in/fareed-shoukat-490a47148</a></span></div>
+</header>
+<section><h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Android</h3><p>Kotlin, Java, Jetpack Compose, Android SDK, Coroutines, Flow, Hilt, Room, DataStore, WorkManager, Retrofit</p></div>
+<div class="card"><h3>iOS</h3><p>Swift, SwiftUI, Xcode</p></div>
+<div class="card"><h3>Cross-platform</h3><p>Flutter, React Native, and Kotlin Multiplatform for shared business logic, networking and data layers</p></div>
+<div class="card"><h3>Backend</h3><p>Java, Spring Boot, REST APIs, SQL Server, MongoDB</p></div>
+<div class="card"><h3>Payments</h3><p>Stripe (PaymentSheet, Payment Intents, webhooks), PayPal, Google Pay, Apple Pay, 3D Secure</p></div>
+<div class="card"><h3>AI-assisted development</h3><p>Claude Code, Cursor, MCP servers, with human code review and CI checks</p></div>
+<div class="card"><h3>Quality and delivery</h3><p>JUnit, Robolectric, Espresso, SonarQube, mobile CI/CD</p></div>
+<div class="card"><h3>Leadership</h3><p>Team management, technical direction, code reviews, mentoring</p></div>
+</div>
+</section>
+<section><h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>Persivia Care Management apps</h3><p>Provider and patient apps with patient records, care plans, assessments, messaging, audio and video calls, and in-app payments.</p><p class="tech">Kotlin, Swift, Compose, SwiftUI, Spring Boot, Twilio, Stripe</p></div>
+<div class="card"><h3>Solar monitoring and energy management</h3><p>Tracks daily and monthly generation, consumption, system efficiency and past readings on Android and iOS.</p><p class="tech">Kotlin Multiplatform, Compose, SwiftUI</p></div>
+<div class="card"><h3>Aura POS and Tracking</h3><p>Point-of-sale and tracking app.</p></div>
+<div class="card"><h3>ForexChief</h3><p>Forex brokerage app with trading accounts, deposits, withdrawals, transfers and live chat.</p></div>
+<div class="card"><h3>iCarry</h3><p>Delivery platform connecting senders with nearby carriers, with tracking, notifications, payments and payouts.</p><p class="tech">PayPal</p></div>
+<div class="card"><h3>Mosnacks</h3><p>E-commerce app with categories, cart, checkout, ratings and location-based availability.</p><p class="tech">Kotlin, Stripe, PayPal</p></div>
+<div class="card"><h3>PurpleState</h3><p>Voting app with state and legislative information and social sign-in.</p><p class="tech">Google and Facebook sign-in, location services</p></div>
+<div class="card"><h3>Shareversity</h3><p>Student app with documents, timetable, results, notifications and QR attendance.</p></div>
+<div class="card"><h3>Silent Me</h3><p>Location-aware utility that manages phone silent mode automatically.</p></div>
+</div>
+</section>
+<section><h2>Experience</h2>
+<div class="job"><h3>Principal Software Engineer</h3><p class="meta">Persivia Inc., hybrid. Oct 2025 to present</p><ul><li>Manage a team of engineers delivering the Care Management provider and patient apps.</li><li>Integrated Stripe into the Provider app with Google Pay, Apple Pay and 3D Secure, so raw card data never reaches our servers.</li><li>Built Spring Boot payment APIs with webhook handling and idempotent transaction processing.</li><li>Lead Kotlin Multiplatform development across Android and iOS.</li><li>Drive AI-assisted development across the team, with every change reviewed by a person and checked in CI.</li></ul></div>
+<div class="job"><h3>Senior Software Engineer</h3><p class="meta">Persivia Inc., hybrid. Jul 2022 to Oct 2025</p><ul><li>Built native Android and iOS healthcare apps for care managers, providers and patients.</li><li>Migrated the Provider Android app from Java to Kotlin with an MVVM architecture.</li><li>Integrated video calling and messaging with Twilio, QuickBlox and PubNub.</li></ul></div>
+<div class="job"><h3>Software Engineer, previously Associate</h3><p class="meta">Soliton Technologies, Lahore. Sep 2019 to Jun 2022</p><ul><li>Built Android apps in Java and Kotlin with Stripe and PayPal payments, push notifications and location services.</li></ul></div>
+<div class="job"><h3>Associate Software Engineer</h3><p class="meta">Confiz Limited, Lahore. May 2019 to Sep 2019</p><ul><li>Worked on Microsoft Dynamics AX, 365 and GP.</li></ul></div>
+<div class="job"><h3>Trainee Software Engineer, internship</h3><p class="meta">Bulleh Shah Packaging, Lahore. Jun 2018 to Aug 2018</p><ul><li>Worked with Java and PHP.</li></ul></div>
+
+</section>
+<section><h2>Education</h2>
+<h3>BS Computer Science</h3><p class="meta">Government College University, Lahore. 2015 to 2019. CGPA 3.40</p><p>Languages: English, Urdu</p>
+</section>
+<section><h2>Contact</h2>
+<p>Email: <a href="mailto:Freed.shoukat@gmail.com">Freed.shoukat@gmail.com</a></p><p>LinkedIn: <a href="https://www.linkedin.com/in/fareed-shoukat-490a47148">linkedin.com/in/fareed-shoukat-490a47148</a></p>
+</section>
+</main>
+</body>
+</html>
